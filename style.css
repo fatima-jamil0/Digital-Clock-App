@@ -1,0 +1,16 @@
+body{
+    background-color:black;
+    color:rgb(255, 255, 255);
+}
+.container{
+    display: flex;
+    justify-content: center;
+    position: relative;
+  left: 340px;
+    width: 800px;
+    top: 200px;
+    font-size: 50px;
+    border-radius: 20px;
+    box-shadow: 25px 25px 20px rgba(171, 11, 123, 0.57);
+    border:11px  rgb(142, 12, 99) solid ;
+}
